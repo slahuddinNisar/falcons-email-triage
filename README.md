@@ -1,0 +1,86 @@
+
+# AI Email Triage for Falcons Sports Club
+
+## Project Overview
+
+The AI Email Triage project aims to help Falcons Sports Club manage incoming emails more efficiently.
+
+The club receives many emails about bookings, membership fees, events, complaints, and general enquiries.
+
+This project will eventually use Artificial Intelligence and Large Language Models (LLMs) to classify emails into different categories and help prioritize important requests.
+
+## Current Task - Task 1
+
+This task focuses on setting up the Python project structure and creating a sample dataset of 20 realistic club emails.
+
+The AI classification functionality will be developed in later tasks.
+
+## Project Structure
+
+```text
+falcons-email-triage/
+│
+├── data/
+│   └── sample_emails.json
+│
+└── README.md
+```
+
+## Dataset Information
+
+The sample_emails.json file contains exactly 20 sample emails.
+
+Each email contains three fields:
+
+- id: A unique identification number for the email.
+- subject: The subject of the email.
+- body: The actual email message.
+
+The dataset covers different topics, including:
+
+- Bookings and reservations
+- Membership fees and payments
+- Sports events and tournaments
+- General enquiries
+- Complaints and facility issues
+
+## How to View the Dataset
+
+1. Open the project folder.
+2. Open the data folder.
+3. Open sample_emails.json using VS Code or any text editor.
+4. Review the sample email objects.
+
+## How to Add More Emails
+
+To add another email:
+
+1. Open data/sample_emails.json.
+2. Add a comma after the previous email object.
+3. Create a new object with id, subject, and body fields.
+4. Give the new email a unique ID.
+5. Save the file.
+
+Example:
+
+{
+  "id": 21,
+  "subject": "New Sports Facility Enquiry",
+  "body": "Hello, I would like information about the new sports facilities."
+}
+
+Make sure that the JSON syntax is valid.
+
+## Technologies Used
+
+- Python
+- JSON
+- Git
+- GitHub
+- Visual Studio Code
+
+## Project Status
+
+Task 1: Project setup and sample email dataset - Completed.
+
+Future tasks will include developing the AI classification prompt, processing emails, handling errors, and generating a summary report.
