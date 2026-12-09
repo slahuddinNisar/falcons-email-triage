@@ -84,3 +84,33 @@ Make sure that the JSON syntax is valid.
 Task 1: Project setup and sample email dataset - Completed.
 
 Future tasks will include developing the AI classification prompt, processing emails, handling errors, and generating a summary report.
+
+
+
+
+
+## Task 2: Email Classification Prompt Test
+
+This task tests an AI prompt that classifies emails into three categories:
+Booking, Fee, and General.
+
+### Project files
+- prompts/classify_prompt.txt: Contains the email classification instructions.
+- scripts/test_prompt.py: Reads five emails and sends them to the Groq AI model.
+- results/results_test.json: Stores the five classification results.
+
+### How to run
+
+1. Install the required library:
+
+   pip install groq
+
+2. Set your Groq API key in PowerShell:
+
+   $env:GROQ_API_KEY="your_api_key"
+
+3. Run the script:
+
+   python scripts/test_prompt.py
+
+The script reads five sample emails, classifies them, validates the categories, and saves the results in results/results_test.json.

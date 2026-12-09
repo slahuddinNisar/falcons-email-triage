@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "category": "Booking",
+        "reason": "The email asks to reserve a sports facility."
+    },
+    {
+        "id": 2,
+        "category": "Fee",
+        "reason": "The email requests information about membership fees and registration charges."
+    },
+    {
+        "id": 3,
+        "category": "General",
+        "reason": "The email requests information about an upcoming event and registration details, not a booking or fee inquiry."
+    },
+    {
+        "id": 4,
+        "category": "Booking",
+        "reason": "The email asks to reserve a badminton court."
+    },
+    {
+        "id": 5,
+        "category": "Fee",
+        "reason": "The email asks about renewing membership and inquires about membership fee changes."
+    }
+]
