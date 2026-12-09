@@ -114,3 +114,37 @@ Booking, Fee, and General.
    python scripts/test_prompt.py
 
 The script reads five sample emails, classifies them, validates the categories, and saves the results in results/results_test.json.
+
+
+
+
+
+
+---
+
+## Task 3: Full Email Classification and Error Handling
+
+In this task, I updated the email classification system to process all 20 sample emails using the Groq API.
+
+### Features
+- Processes all 20 sample emails.
+- Uses try/except for API error handling.
+- Validates AI-generated categories.
+- Assigns Unclassified when classification fails or the category is invalid.
+- Logs errors in logs/errors.log.
+- Saves classification results in results/results_full.json.
+
+### Files
+- `scripts/classify_emails.py` - Main classification script.
+- `results/results_full.json` - Contains all 20 classification results.
+- `logs/errors.log` - Stores classification errors.
+
+### How to Run
+
+Set the Groq API key in PowerShell:
+
+`$env:GROQ_API_KEY="your_api_key"`
+
+Run the script:
+
+`python scripts/classify_emails.py`

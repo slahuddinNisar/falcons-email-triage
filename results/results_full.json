@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "category": "Booking",
+        "reason": "The email asks to reserve a sports facility."
+    },
+    {
+        "id": 2,
+        "category": "Fee",
+        "reason": "The email requests information about membership fees and registration charges."
+    },
+    {
+        "id": 3,
+        "category": "General",
+        "reason": "The email requests information about an upcoming event and registration details, not a booking or fee inquiry."
+    },
+    {
+        "id": 4,
+        "category": "Booking",
+        "reason": "The email asks to reserve a badminton court."
+    },
+    {
+        "id": 5,
+        "category": "Fee",
+        "reason": "The email asks about renewing membership and inquires about membership fee changes."
+    },
+    {
+        "id": 6,
+        "category": "General",
+        "reason": "The email is about registering for a tournament, not booking a facility or discussing fees."
+    },
+    {
+        "id": 7,
+        "category": "Booking",
+        "reason": "The email requests cancellation of a sports facility booking."
+    },
+    {
+        "id": 8,
+        "category": "Fee",
+        "reason": "The email concerns a membership fee payment and requests confirmation."
+    },
+    {
+        "id": 9,
+        "category": "General",
+        "reason": "The email asks for information about pool opening and closing times."
+    },
+    {
+        "id": 10,
+        "category": "General",
+        "reason": "The email asks for information about an event date and activities, which is a general inquiry."
+    },
+    {
+        "id": 11,
+        "category": "Fee",
+        "reason": "The email asks about membership charges."
+    },
+    {
+        "id": 12,
+        "category": "Booking",
+        "reason": "The email asks to reserve a sports facility."
+    },
+    {
+        "id": 13,
+        "category": "Fee",
+        "reason": "The email requests a refund for a cancelled reservation."
+    },
+    {
+        "id": 14,
+        "category": "General",
+        "reason": "The email is about volunteering and registration for an event, not a booking or fee inquiry."
+    },
+    {
+        "id": 15,
+        "category": "General",
+        "reason": "The email asks for guidance on replacing a lost membership card."
+    },
+    {
+        "id": 16,
+        "category": "General",
+        "reason": "The email is a complaint about a facility issue, not a booking or fee inquiry."
+    },
+    {
+        "id": 17,
+        "category": "Booking",
+        "reason": "The email asks to reserve a sports facility."
+    },
+    {
+        "id": 18,
+        "category": "Fee",
+        "reason": "The email asks about membership packages and their prices."
+    },
+    {
+        "id": 19,
+        "category": "General",
+        "reason": "The email requests information about the championship schedule and reporting time, which is a general inquiry."
+    },
+    {
+        "id": 20,
+        "category": "General",
+        "reason": "The email asks for general information about available sports facilities and activities."
+    }
+]
