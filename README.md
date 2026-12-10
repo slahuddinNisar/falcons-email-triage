@@ -148,3 +148,21 @@ Set the Groq API key in PowerShell:
 Run the script:
 
 `python scripts/classify_emails.py`
+
+
+
+
+
+
+---
+
+## Task 4: Summary Report and Project Handover
+
+Created a summary report showing the classification counts for all 20 emails.
+
+### Summary Report
+See `reports/summary_report.txt` for the category counts.
+
+### Handover Documentation
+For installation instructions, usage, output explanations, and limitations, see the [HANDOVER.md](HANDOVER.md) document.
+

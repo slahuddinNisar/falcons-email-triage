@@ -1,0 +1,13 @@
+FALCONS SPORTS CLUB - EMAIL CLASSIFICATION SUMMARY
+=======================================================
+
+Total emails processed: 20
+
+Classification counts:
+Booking: 5
+Fee: 6
+General: 9
+Unclassified: 0
+
+=======================================================
+Report generated from results/results_full.json
